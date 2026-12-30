@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../YAZO.Application/YAZO.Application.csproj" />
+  <Project Path="../YAZO.Domain/YAZO.Domain.csproj" />
+  <Project Path="../YAZO.Infrastructure/YAZO.Infrastructure.csproj" />
+  <Project Path="YAZO_API.csproj" />
+</Solution>
